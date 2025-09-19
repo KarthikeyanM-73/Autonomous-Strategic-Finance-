@@ -1,0 +1,34 @@
+{
+  "large_customers": {
+    "description": "Enterprise clients with high contract values",
+    "initial_customers": 50,
+    "revenue_per_customer": 16500,
+    "sales_hire_rate_per_month": 2,
+    "churn_rate_per_month": 0.02,
+    "formula": {
+      "new_customers": "sales_hires * revenue_per_customer",
+      "total_revenue": "(initial_customers + cumulative_new_customers - churned_customers) * revenue_per_customer"
+    }
+  },
+
+  "smb_customers": {
+    "description": "Small & medium-sized business segment",
+    "initial_customers": 200,
+    "avg_revenue_per_customer": 1200,
+    "cac": 1500,
+    "conversion_rate": 0.45,
+    "marketing_spend_per_month": 10000,
+    "churn_rate_per_month": 0.05,
+    "formula": {
+      "new_leads": "marketing_spend_per_month / cac",
+      "new_customers": "new_leads * conversion_rate",
+      "total_revenue": "(initial_customers + cumulative_new_customers - churned_customers) * avg_revenue_per_customer"
+    }
+  },
+
+  "general": {
+    "forecast_horizon_months": 12,
+    "report_start_date": "2025-01-01",
+    "report_frequency": "monthly"
+  }
+}

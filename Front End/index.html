@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Autonomous Strategic Finance AI</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header class="navbar">
+    <h1>🤖 Autonomous Strategic Finance AI</h1>
+  </header>
+
+  <section id="inputs" class="section">
+    <h2>📥 Input Your Assumptions</h2>
+    <textarea id="queryInput" placeholder="E.g. 'large' or 'smb' or leave blank for both" rows="2" style="width:80%;"></textarea>
+    <br/>
+    <button id="generateBtn">Run Forecast</button>
+  </section>
+
+  <section id="forecast" class="section">
+    <h2>📊 Forecast Results</h2>
+    <div id="forecastTableContainer">
+      <table id="forecastTable">
+        <thead>
+          <tr>
+            <th>Month</th>
+            <th>Sales People</th>
+            <th>Large Cust.</th>
+            <th>SMB Cust.</th>
+            <th>Revenue Large ($)</th>
+            <th>Revenue SMB ($)</th>
+            <th>Total ($)</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <canvas id="revenueChart" style="max-width:900px; margin-top:20px;"></canvas>
+    <br/>
+    <button class="download-btn" id="downloadExcelBtn">⬇️ Download Excel</button>
+  </section>
+
+  <footer>
+    <p>⚡ Built at Hackathon 2025 | CFO AI Platform</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
